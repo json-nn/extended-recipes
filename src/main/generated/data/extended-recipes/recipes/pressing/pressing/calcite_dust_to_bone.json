@@ -1,0 +1,13 @@
+{
+  "type": "create:pressing",
+  "ingredients": [
+    {
+      "item": "extended-recipes:calcite_dust"
+    }
+  ],
+  "results": [
+    {
+      "item": "minecraft:bone"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "item": "extended-recipes:calcite_dust"
+    },
+    {
+      "item": "minecraft:green_dye"
+    },
+    {
+      "amount": 20250,
+      "fluid": "minecraft:water",
+      "nbt": {}
+    }
+  ],
+  "results": [
+    {
+      "item": "extended-recipes:raw_slime_ball"
+    }
+  ]
+}

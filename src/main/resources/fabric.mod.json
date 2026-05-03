@@ -1,0 +1,36 @@
+{
+	"schemaVersion": 1,
+	"id": "extended-recipes",
+	"version": "${version}",
+	"name": "Create: Extended recipes",
+	"description": "Adds new QoL and other recipes",
+	"authors": [
+		"JSON"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/extended-recipes/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"org.minechestplate.CreateExtendedRecipes"
+		],
+		"client": [
+			"org.minechestplate.client.CreateExtendedRecipesClient"
+		],
+		"fabric-datagen": [
+			"org.minechestplate.client.utils.CERDataGenerator"
+		]
+	},
+	"mixins": [],
+	"depends": {
+		"fabricloader": ">=0.19.2",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*",
+		"create": ">=6.0"
+	}
+}
