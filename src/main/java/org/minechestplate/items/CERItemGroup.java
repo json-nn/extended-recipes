@@ -13,9 +13,9 @@ import org.minechestplate.CreateExtendedRecipes;
 public class CERItemGroup {
     public static final ItemGroup CERecipes = Registry.register(
             Registries.ITEM_GROUP,
-            new Identifier(CreateExtendedRecipes.MOD_ID, "Create Extended Recipes"),
+            new Identifier(CreateExtendedRecipes.MOD_ID, "extended-recipes"),
             FabricItemGroup.builder()
-                    .displayName(Text.translatable("extended-recipes"))
+                    .displayName(Text.translatable("Create: Extended Recipes"))
                     .icon(() -> new ItemStack(CERItems.CALCITE_DUST))
                     .entries((displayContext, entries) -> {
                         Registries.ITEM.getIds().forEach(id -> {
