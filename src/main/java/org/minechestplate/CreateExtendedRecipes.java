@@ -1,7 +1,6 @@
 package org.minechestplate;
 
 import net.fabricmc.api.ModInitializer;
-
 import net.fabricmc.loader.api.FabricLoader;
 import org.minechestplate.items.CERItemGroup;
 import org.minechestplate.items.CERItems;
