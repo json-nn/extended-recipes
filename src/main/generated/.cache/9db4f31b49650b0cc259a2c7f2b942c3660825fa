@@ -1,9 +1,8 @@
-// 1.20.1	2026-05-03T20:57:02.7705254	Create: Extended recipes/Recipes
+// 1.20.1	2026-05-03T21:06:47.2080357	Create: Extended recipes/Recipes
 82944a8898a175256853257b53b43054cebef5cb data\extended-recipes\recipes\pressing\raw_slime_ball_to_slime_ball.json
 eb84651a9ba52552127d266e650c29ed238edd2b data\extended-recipes\recipes\mixing\diorite_to_calcite.json
-629f7feb2048319f575e08effa8f79c3910a7147 data\extended-recipes\recipes\pressing\ugar_cane_to_paper.json
-24354f329cf65609c7c25f5a02ebe40403a24ea2 data\extended-recipes\recipes\crushing\calcite_to_calcite_dust.json
 d17c856e64388a24462f2fbd68d4c212bedc840f data\extended-recipes\recipes\pressing\calcite_dust_to_bone.json
+24354f329cf65609c7c25f5a02ebe40403a24ea2 data\extended-recipes\recipes\crushing\calcite_to_calcite_dust.json
 adb38e157d33741330434d2a43d4ccc666693f8e data\extended-recipes\recipes\haunting\leather_from_flesh.json
-d0fd08dcbf62e8b766c8fd9eff9f6bab7c30e275 data\extended-recipes\recipes\compacting\raw_slime_ball.json
 615af10cbaa62234c5f5049b1b647aee55bd27ee data\extended-recipes\recipes\mixing\sugar_to_honey.json
+d0fd08dcbf62e8b766c8fd9eff9f6bab7c30e275 data\extended-recipes\recipes\compacting\raw_slime_ball.json

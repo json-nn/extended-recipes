@@ -46,14 +46,6 @@ public class CERRecipeProvider extends FabricRecipeProvider {
                 .output(Items.SLIME_BALL, 1)
                 .build(exporter); //raw slime_ball to slime_ball
 
-        new ProcessingRecipeBuilder<>(
-                PressingRecipe::new,
-                new Identifier(CreateExtendedRecipes.MOD_ID, "ugar_cane_to_paper")
-        )
-                .withItemIngredients(Ingredient.ofItems(Items.SUGAR_CANE))
-                .output(Items.PAPER, 1)
-                .build(exporter); //sugar cane to paper
-
 
         //crushing
         new ProcessingRecipeBuilder<>(
