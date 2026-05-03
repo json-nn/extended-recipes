@@ -13,7 +13,7 @@ import org.minechestplate.CreateExtendedRecipes;
 public class CERItemGroup {
     public static final ItemGroup CERecipes = Registry.register(
             Registries.ITEM_GROUP,
-            new Identifier(CreateExtendedRecipes.MOD_ID, "extended-recipes"),
+            new Identifier(CreateExtendedRecipes.MOD_ID, "Create: Extended Recipes"),
             FabricItemGroup.builder()
                     .displayName(Text.translatable("extended-recipes"))
                     .icon(() -> new ItemStack(CERItems.CALCITE_DUST))
