@@ -32,7 +32,7 @@ public class CERRecipeProvider extends FabricRecipeProvider {
         //pressing
         new ProcessingRecipeBuilder<>(
                 PressingRecipe::new,
-                new Identifier(CreateExtendedRecipes.MOD_ID, "pressing/calcite_dust_to_bone")
+                new Identifier(CreateExtendedRecipes.MOD_ID, "calcite_dust_to_bone")
         )
                 .withItemIngredients(Ingredient.ofItems(CERItems.CALCITE_DUST))
                 .output(Items.BONE, 1)
@@ -40,7 +40,7 @@ public class CERRecipeProvider extends FabricRecipeProvider {
 
         new ProcessingRecipeBuilder<>(
                 PressingRecipe::new,
-                new Identifier(CreateExtendedRecipes.MOD_ID, "pressing/raw_slime_ball_to_slime_ball")
+                new Identifier(CreateExtendedRecipes.MOD_ID, "raw_slime_ball_to_slime_ball")
         )
                 .withItemIngredients(Ingredient.ofItems(CERItems.RAW_SLIME_BALL))
                 .output(Items.SLIME_BALL, 1)
@@ -48,7 +48,7 @@ public class CERRecipeProvider extends FabricRecipeProvider {
 
         new ProcessingRecipeBuilder<>(
                 PressingRecipe::new,
-                new Identifier(CreateExtendedRecipes.MOD_ID, "pressing/sugar_cane_to_paper")
+                new Identifier(CreateExtendedRecipes.MOD_ID, "ugar_cane_to_paper")
         )
                 .withItemIngredients(Ingredient.ofItems(Items.SUGAR_CANE))
                 .output(Items.PAPER, 1)
@@ -58,7 +58,7 @@ public class CERRecipeProvider extends FabricRecipeProvider {
         //crushing
         new ProcessingRecipeBuilder<>(
                 CrushingRecipe::new,
-                new Identifier(CreateExtendedRecipes.MOD_ID, "crushing/calcite_to_calcite_dust")
+                new Identifier(CreateExtendedRecipes.MOD_ID, "calcite_to_calcite_dust")
         )
                 .withItemIngredients(Ingredient.ofItems(Items.CALCITE))
                 .output(0.6f, CERItems.CALCITE_DUST, 1)
@@ -70,7 +70,7 @@ public class CERRecipeProvider extends FabricRecipeProvider {
         //compacting
         new ProcessingRecipeBuilder<>(
                 CompactingRecipe::new,
-                new Identifier(CreateExtendedRecipes.MOD_ID, "compacting/raw_slime_ball")
+                new Identifier(CreateExtendedRecipes.MOD_ID, "raw_slime_ball")
         )
                 .withItemIngredients(
                         Ingredient.ofItems(CERItems.CALCITE_DUST),
@@ -85,7 +85,7 @@ public class CERRecipeProvider extends FabricRecipeProvider {
         //mixing
         new ProcessingRecipeBuilder<>(
                 MixingRecipe::new,
-                new Identifier(CreateExtendedRecipes.MOD_ID, "mixing/diorite_to_calcite")
+                new Identifier(CreateExtendedRecipes.MOD_ID, "diorite_to_calcite")
         )
                 .withItemIngredients(
                         Ingredient.ofItems(Items.DIORITE),
@@ -99,7 +99,7 @@ public class CERRecipeProvider extends FabricRecipeProvider {
 
         new ProcessingRecipeBuilder<>(
                 MixingRecipe::new,
-                new Identifier(CreateExtendedRecipes.MOD_ID, "mixing/sugar_to_honey")
+                new Identifier(CreateExtendedRecipes.MOD_ID, "sugar_to_honey")
         )
                 .withItemIngredients(
                         Ingredient.ofItems(Items.SUGAR),
@@ -117,7 +117,7 @@ public class CERRecipeProvider extends FabricRecipeProvider {
         //haunting
         new ProcessingRecipeBuilder<>(
                 HauntingRecipe::new,
-                new Identifier(CreateExtendedRecipes.MOD_ID, "haunting/leather_from_flesh")
+                new Identifier(CreateExtendedRecipes.MOD_ID, "leather_from_flesh")
         )
                 .withItemIngredients(
                         Ingredient.ofItems(Items.ROTTEN_FLESH)
