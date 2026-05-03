@@ -5,7 +5,7 @@ import net.fabricmc.fabric.api.datagen.v1.FabricDataGenerator;
 import org.minechestplate.client.utils.datagen.CERItemTagProvider;
 import org.minechestplate.client.utils.datagen.CERModelProvider;
 import org.minechestplate.client.utils.datagen.CERRecipeProvider;
-import org.minechestplate.client.utils.datagen.lang.CERRuLangProvider;
+import org.minechestplate.client.utils.datagen.lang.CEREnUsLangProvider;
 
 public class CERDataGenerator implements DataGeneratorEntrypoint {
 	@Override
@@ -15,7 +15,7 @@ public class CERDataGenerator implements DataGeneratorEntrypoint {
 		pack.addProvider(CERItemTagProvider::new);
 		pack.addProvider(CERRecipeProvider::new);
 		pack.addProvider(CERModelProvider::new);
-		pack.addProvider(CERRuLangProvider::new);
+		pack.addProvider(CEREnUsLangProvider::new);
 
 	}
 }

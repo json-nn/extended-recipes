@@ -4,8 +4,8 @@ import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricLanguageProvider;
 import org.minechestplate.items.CERItems;
 
-public class CERRuLangProvider extends FabricLanguageProvider {
-    public CERRuLangProvider(FabricDataOutput dataOutput) {
+public class CEREnUsLangProvider extends FabricLanguageProvider {
+    public CEREnUsLangProvider(FabricDataOutput dataOutput) {
         super(dataOutput, "en_us");
     }
 
