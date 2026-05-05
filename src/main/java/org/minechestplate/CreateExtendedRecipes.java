@@ -2,8 +2,6 @@ package org.minechestplate;
 
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.loader.api.FabricLoader;
-import org.minechestplate.items.CERItemGroup;
-import org.minechestplate.items.CERItems;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -19,8 +17,6 @@ public class CreateExtendedRecipes implements ModInitializer {
 	@Override
 	public void onInitialize() {
 
-		CERItems.registerCERItems();
-		CERItemGroup.registerCERItemGroup();
 
 		LOGGER.info("Create Extended Recipes v{} initializing!", version);
 	}
