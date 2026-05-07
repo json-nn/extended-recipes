@@ -20,7 +20,7 @@ loom {
 	splitEnvironmentSourceSets()
 
 	mods {
-		"extended-recipes" {
+		"extended_recipes" {
 			sourceSet sourceSets.main
 			sourceSet sourceSets.client
 		}

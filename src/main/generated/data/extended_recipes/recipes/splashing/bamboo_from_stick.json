@@ -1,0 +1,14 @@
+{
+  "type": "create:splashing",
+  "ingredients": [
+    {
+      "item": "minecraft:stick"
+    }
+  ],
+  "results": [
+    {
+      "chance": 0.45,
+      "item": "minecraft:bamboo"
+    }
+  ]
+}

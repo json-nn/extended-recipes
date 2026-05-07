@@ -1,0 +1,14 @@
+{
+  "type": "create:haunting",
+  "ingredients": [
+    {
+      "item": "minecraft:amethyst_shard"
+    }
+  ],
+  "results": [
+    {
+      "chance": 0.65,
+      "item": "minecraft:echo_shard"
+    }
+  ]
+}

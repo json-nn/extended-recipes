@@ -1,0 +1,14 @@
+{
+  "type": "create:haunting",
+  "ingredients": [
+    {
+      "item": "minecraft:leather_boots"
+    }
+  ],
+  "results": [
+    {
+      "chance": 0.85,
+      "item": "minecraft:rabbit_foot"
+    }
+  ]
+}

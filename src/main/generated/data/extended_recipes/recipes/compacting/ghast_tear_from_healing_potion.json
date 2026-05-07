@@ -1,0 +1,21 @@
+{
+  "type": "create:compacting",
+  "heatRequirement": "superheated",
+  "ingredients": [
+    {
+      "item": "minecraft:spider_eye"
+    },
+    {
+      "amount": 20250,
+      "fluid": "create:potion",
+      "nbt": {
+        "Potion": "minecraft:healing"
+      }
+    }
+  ],
+  "results": [
+    {
+      "item": "minecraft:ghast_tear"
+    }
+  ]
+}

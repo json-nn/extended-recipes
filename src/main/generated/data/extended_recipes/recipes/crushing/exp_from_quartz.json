@@ -1,0 +1,18 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "minecraft:quartz"
+    }
+  ],
+  "results": [
+    {
+      "chance": 0.5,
+      "item": "create:experience_nugget"
+    },
+    {
+      "chance": 0.1,
+      "item": "minecraft:quartz"
+    }
+  ]
+}

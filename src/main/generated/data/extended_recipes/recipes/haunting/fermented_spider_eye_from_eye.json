@@ -1,0 +1,14 @@
+{
+  "type": "create:haunting",
+  "ingredients": [
+    {
+      "item": "minecraft:spider_eye"
+    }
+  ],
+  "results": [
+    {
+      "chance": 0.55,
+      "item": "minecraft:fermented_spider_eye"
+    }
+  ]
+}

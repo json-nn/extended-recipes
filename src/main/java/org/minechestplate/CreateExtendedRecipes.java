@@ -6,11 +6,11 @@ import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
 public class CreateExtendedRecipes implements ModInitializer {
-	public static final String MOD_ID = "extended-recipes";
+	public static final String MOD_ID = "extended_recipes";
 	public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
 
 	String version = FabricLoader.getInstance()
-			.getModContainer("extended-recipes")
+			.getModContainer("extended_recipes")
 			.map(container -> container.getMetadata().getVersion().getFriendlyString())
 			.orElse("Unknown");
 

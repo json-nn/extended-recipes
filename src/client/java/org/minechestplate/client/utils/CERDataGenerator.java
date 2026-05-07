@@ -12,11 +12,12 @@ public class CERDataGenerator implements DataGeneratorEntrypoint {
 
 		//recipes
 		pack.addProvider(CERRecipeProvider::new);
-		pack.addProvider(CERPressingRecipeProvider::new);
+		pack.addProvider(CERMixingRecipeProvider::new);
 		pack.addProvider(CERCompactingRecipeProvider::new);
 		pack.addProvider(CERDeployingRecipeProvider::new);
 		pack.addProvider(CERFanRecipeProvider::new);
 		pack.addProvider(CERCrushingRecipeProvider::new);
+		pack.addProvider(CERFillingRecipeProvider::new);
 
 	}
 }

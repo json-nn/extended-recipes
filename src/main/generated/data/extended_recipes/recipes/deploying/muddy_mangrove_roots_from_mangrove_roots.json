@@ -1,0 +1,16 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    {
+      "item": "minecraft:mangrove_roots"
+    },
+    {
+      "item": "minecraft:mud"
+    }
+  ],
+  "results": [
+    {
+      "item": "minecraft:muddy_mangrove_roots"
+    }
+  ]
+}

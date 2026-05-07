@@ -1,6 +1,6 @@
 {
 	"schemaVersion": 1,
-	"id": "extended-recipes",
+	"id": "extended_recipes",
 	"version": "${version}",
 	"name": "Create: Extended recipes",
 	"description": "Adds new QoL and other recipes",
@@ -12,7 +12,7 @@
 		"sources": "https://github.com/FabricMC/fabric-example-mod"
 	},
 	"license": "MIT",
-	"icon": "assets/extended-recipes/icon.png",
+	"icon": "assets/extended_recipes/icon.png",
 	"environment": "*",
 	"entrypoints": {
 		"main": [

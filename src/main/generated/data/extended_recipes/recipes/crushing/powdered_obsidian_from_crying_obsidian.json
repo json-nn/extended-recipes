@@ -1,0 +1,22 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "minecraft:crying_obsidian"
+    }
+  ],
+  "results": [
+    {
+      "chance": 0.7,
+      "item": "create:powdered_obsidian"
+    },
+    {
+      "chance": 0.1,
+      "item": "create:powdered_obsidian"
+    },
+    {
+      "chance": 0.2,
+      "item": "minecraft:amethyst_shard"
+    }
+  ]
+}

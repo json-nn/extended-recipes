@@ -1,0 +1,17 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "minecraft:cracked_nether_bricks"
+    }
+  ],
+  "results": [
+    {
+      "item": "minecraft:nether_brick"
+    },
+    {
+      "chance": 0.01,
+      "item": "minecraft:netherite_scrap"
+    }
+  ]
+}

@@ -2,10 +2,7 @@ package org.minechestplate.client.utils.datagen;
 
 import com.simibubi.create.content.fluids.transfer.EmptyingRecipe;
 import com.simibubi.create.content.kinetics.millstone.MillingRecipe;
-import com.simibubi.create.content.kinetics.mixer.CompactingRecipe;
-import com.simibubi.create.content.processing.recipe.HeatCondition;
 import com.simibubi.create.content.processing.recipe.ProcessingRecipeBuilder;
-import com.simibubi.create.foundation.fluid.FluidIngredient;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricRecipeProvider;
 import net.minecraft.data.server.recipe.RecipeJsonProvider;
@@ -45,8 +42,9 @@ public class CERRecipeProvider extends FabricRecipeProvider {
                         Ingredient.ofItems(Items.MAGMA_BLOCK)
                 )
                 .output(Items.NETHERRACK)
-                .output(Fluids.LAVA, 8100)
+                .output(Fluids.LAVA, 40500)
                 .build(exporter); //lava_from_magma_block
+
 
         new ProcessingRecipeBuilder<>(
                 EmptyingRecipe::new,
@@ -58,6 +56,7 @@ public class CERRecipeProvider extends FabricRecipeProvider {
                 .output(Items.ROOTED_DIRT)
                 .output(Fluids.WATER, 40500)
                 .build(exporter); //water_from_muddy_mangrove_roots
+
 
     }
     @Override

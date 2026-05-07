@@ -1,0 +1,25 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "create:limestone"
+    }
+  ],
+  "results": [
+    {
+      "item": "minecraft:gravel"
+    },
+    {
+      "chance": 0.55,
+      "item": "minecraft:sand"
+    },
+    {
+      "chance": 0.5,
+      "item": "minecraft:white_dye"
+    },
+    {
+      "chance": 0.15,
+      "item": "minecraft:light_gray_dye"
+    }
+  ]
+}
