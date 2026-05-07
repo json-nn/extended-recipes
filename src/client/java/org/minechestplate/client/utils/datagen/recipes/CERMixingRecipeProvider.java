@@ -119,7 +119,8 @@ public class CERMixingRecipeProvider extends FabricRecipeProvider {
                         Ingredient.ofItems(Items.END_STONE),
                         Ingredient.ofItems(Items.FIRE_CHARGE),
                         Ingredient.ofItems(Items.BLAZE_POWDER),
-                        Ingredient.ofItems(Items.BLAZE_POWDER)
+                        Ingredient.ofItems(Items.BLAZE_POWDER),
+                        Ingredient.ofStacks(HarmingPotionStack)
                 )
                 .output(new ItemStack(Items.GUNPOWDER,3))
                 .requiresHeat(HeatCondition.SUPERHEATED)
