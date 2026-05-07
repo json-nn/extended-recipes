@@ -30,7 +30,7 @@ public class CERRecipeProvider extends FabricRecipeProvider {
                 .withItemIngredients(
                         Ingredient.ofItems(Items.NETHER_WART_BLOCK)
                 )
-                .output(Items.NETHER_WART)
+                .output(0.4f, Items.NETHER_WART)
                 .build(exporter); //nether_wart_from_wart_block
 
         //draining

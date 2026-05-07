@@ -14,7 +14,7 @@
       "item": "minecraft:sand"
     },
     {
-      "chance": 0.5,
+      "chance": 0.1,
       "item": "minecraft:creeper_head"
     }
   ]

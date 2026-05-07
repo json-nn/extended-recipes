@@ -70,7 +70,7 @@ public class CERCrushingRecipeProvider extends FabricRecipeProvider {
                 )
                 .output(Items.SAND)
                 .output(0.70f, Items.SAND)
-                .output(0.5f, Items.CREEPER_HEAD)
+                .output(0.1f, Items.CREEPER_HEAD)
                 .build(exporter); //sand_from_chiseled_sandstone
 
         new ProcessingRecipeBuilder<>(
@@ -82,19 +82,19 @@ public class CERCrushingRecipeProvider extends FabricRecipeProvider {
                 )
                 .output(Items.GRAVEL)
                 .output(0.55f, Items.SAND)
-                .output(0.5f, Items.WHITE_DYE)
+                .output(0.05f, Items.WHITE_DYE)
                 .output(0.15f, Items.LIGHT_GRAY_DYE)
                 .build(exporter); //gravel_from_limestone
 
         //mether
         new ProcessingRecipeBuilder<>(
                 CrushingRecipe::new,
-                new Identifier(CreateExtendedRecipes.MOD_ID, "nether_brick_from_nether_bricks")
+                new Identifier(CreateExtendedRecipes.MOD_ID, "nether_brick_from_cracked_nether_bricks")
         )
                 .withItemIngredients(
                         Ingredient.ofItems(Items.CRACKED_NETHER_BRICKS)
                 )
-                .output(Items.NETHER_BRICK)
+                .output(0.6f, Items.NETHER_BRICK)
                 .output(0.01f, Items.NETHERITE_SCRAP)
                 .build(exporter); //nether_brick_from_nether_bricks
 
@@ -154,7 +154,7 @@ public class CERCrushingRecipeProvider extends FabricRecipeProvider {
                         Ingredient.ofItems(Items.CHISELED_NETHER_BRICKS)
                 )
                 .output(0.9f, Items.NETHER_BRICK)
-                .output(0.5f, Items.WITHER_SKELETON_SKULL)
+                .output(0.1f, Items.WITHER_SKELETON_SKULL)
                 .build(exporter); //nether_brick_from_chiseled_nether_bricks
 
         //end

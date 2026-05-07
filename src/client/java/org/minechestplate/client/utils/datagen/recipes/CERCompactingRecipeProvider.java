@@ -225,7 +225,7 @@ public class CERCompactingRecipeProvider extends FabricRecipeProvider {
                         Ingredient.ofItems(Items.CHARCOAL),
                         Ingredient.ofItems(Items.CHARCOAL),
                         Ingredient.ofItems(Items.CHARCOAL),
-                        Ingredient.ofItems(Items.GRAVEL)
+                        Ingredient.ofItems(Items.STONE)
                 )
                 .output(0.45f, Items.COAL_BLOCK)
                 .build(exporter); //coal_block_from_charcoal
@@ -289,7 +289,7 @@ public class CERCompactingRecipeProvider extends FabricRecipeProvider {
                         Ingredient.ofItems(Items.AMETHYST_BLOCK)
                 )
                 .withFluidIngredients(FluidIngredient.fromFluid(Fluids.WATER,40500))
-                .output(0.9f, Items.BUDDING_AMETHYST)
+                .output(0.85f, Items.BUDDING_AMETHYST)
                 .requiresHeat(HeatCondition.SUPERHEATED)
                 .build(exporter); //nautilus_shell_from_scute
 
@@ -330,6 +330,22 @@ public class CERCompactingRecipeProvider extends FabricRecipeProvider {
                 .requiresHeat(HeatCondition.SUPERHEATED)
                 .output(Items.NETHERITE_UPGRADE_SMITHING_TEMPLATE)
                 .build(exporter); //netherite_upgrade_from_metals
+
+
+        new ProcessingRecipeBuilder<>(
+                CompactingRecipe::new,
+                new Identifier(CreateExtendedRecipes.MOD_ID, "blaze_rod_from_powder")
+        )
+                .withItemIngredients(
+                        Ingredient.ofItems(Items.BLAZE_POWDER),
+                        Ingredient.ofItems(Items.BLAZE_POWDER),
+                        Ingredient.ofItems(Items.BLAZE_POWDER),
+                        Ingredient.ofItems(Items.BLAZE_POWDER),
+                        Ingredient.ofItems(Items.BLAZE_POWDER),
+                        Ingredient.ofItems(Items.BLAZE_POWDER)
+                )
+                .output(Items.BLAZE_ROD)
+                .build(exporter); //blaze_rod_from_powder
 
         //end
         new ProcessingRecipeBuilder<>(

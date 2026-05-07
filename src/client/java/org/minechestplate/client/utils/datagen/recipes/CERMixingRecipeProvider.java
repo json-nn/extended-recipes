@@ -125,7 +125,7 @@ public class CERMixingRecipeProvider extends FabricRecipeProvider {
                         Ingredient.ofItems(Items.GLASS_BOTTLE)
                 )
                 .withFluidIngredients(FluidIngredient.fromFluidStack(HarmingPotionStack))
-                .output(new ItemStack(Items.GUNPOWDER,3))
+                .output(Items.DRAGON_BREATH)
                 .requiresHeat(HeatCondition.SUPERHEATED)
                 .build(exporter); //dragon_breath_from_popped_chorus_fruit
 
