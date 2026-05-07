@@ -27,7 +27,14 @@
       "item": "minecraft:blaze_powder"
     },
     {
-      "item": "minecraft:potion"
+      "item": "minecraft:glass_bottle"
+    },
+    {
+      "amount": 20250,
+      "fluid": "create:potion",
+      "nbt": {
+        "Potion": "minecraft:strong_harming"
+      }
     }
   ],
   "results": [

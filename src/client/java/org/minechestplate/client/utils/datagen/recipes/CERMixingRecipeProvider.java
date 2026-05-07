@@ -1,10 +1,12 @@
 package org.minechestplate.client.utils.datagen.recipes;
 
+import com.simibubi.create.AllFluids;
 import com.simibubi.create.AllItems;
 import com.simibubi.create.content.kinetics.mixer.MixingRecipe;
 import com.simibubi.create.content.processing.recipe.HeatCondition;
 import com.simibubi.create.content.processing.recipe.ProcessingRecipeBuilder;
 import com.simibubi.create.foundation.fluid.FluidIngredient;
+import io.github.fabricators_of_create.porting_lib.fluids.FluidStack;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricRecipeProvider;
 import net.minecraft.data.server.recipe.RecipeJsonProvider;
@@ -27,10 +29,10 @@ public class CERMixingRecipeProvider extends FabricRecipeProvider {
     public void generate(Consumer<RecipeJsonProvider> exporter) {
 
         //strong harming
-        NbtCompound harmnbt = new NbtCompound();
-        harmnbt.putString("Potion", "minecraft:strong_harming");
-        ItemStack HarmingPotionStack = new ItemStack(Items.POTION);
-        HarmingPotionStack.setNbt(harmnbt);
+        NbtCompound harmNbt = new NbtCompound();
+        harmNbt.putString("Potion", "minecraft:strong_harming");
+
+        FluidStack HarmingPotionStack = new FluidStack(AllFluids.POTION.get(), 20250, harmNbt);
 
         //overworld
         new ProcessingRecipeBuilder<>(
@@ -120,8 +122,9 @@ public class CERMixingRecipeProvider extends FabricRecipeProvider {
                         Ingredient.ofItems(Items.FIRE_CHARGE),
                         Ingredient.ofItems(Items.BLAZE_POWDER),
                         Ingredient.ofItems(Items.BLAZE_POWDER),
-                        Ingredient.ofStacks(HarmingPotionStack)
+                        Ingredient.ofItems(Items.GLASS_BOTTLE)
                 )
+                .withFluidIngredients(FluidIngredient.fromFluidStack(HarmingPotionStack))
                 .output(new ItemStack(Items.GUNPOWDER,3))
                 .requiresHeat(HeatCondition.SUPERHEATED)
                 .build(exporter); //dragon_breath_from_popped_chorus_fruit

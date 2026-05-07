@@ -1,7 +1,7 @@
-// 1.20.1	2026-05-07T20:18:14.2112923	Create: Extended recipes/CER Mixing Recipes
+// 1.20.1	2026-05-07T20:42:20.4951076	Create: Extended recipes/CER Mixing Recipes
 a80be3994d286dd0542f6942d6c28684bc1b0630 data\extended_recipes\recipes\mixing\wither_skeleton_skull_from_skeleton_skull.json
 a19fc6a9ec6ab78e708f6c708635a49fa9f144f9 data\extended_recipes\recipes\mixing\glowstone_dust_from_cinder_flour.json
 57d9d16846421706f911dd83140770efb265e747 data\extended_recipes\recipes\mixing\gunpowder_from_flint.json
 7bfc05a8ada293de576846a35ad1b6c8839e725e data\extended_recipes\recipes\mixing\nautilus_shell_from_scute.json
-79d302feaf2617677a8d7019004ad89fad3d16c8 data\extended_recipes\recipes\mixing\dragon_breath_from_popped_chorus_fruit.json
+01465b478b2b349ba4f99666a1230eb1f0e458a5 data\extended_recipes\recipes\mixing\dragon_breath_from_popped_chorus_fruit.json
 756f5c4ddf79668575e8d922cfee122adb12e61e data\extended_recipes\recipes\mixing\redstone_from_cinder_flour.json
