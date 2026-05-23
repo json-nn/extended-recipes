@@ -1,0 +1,14 @@
+{
+  "type": "create:splashing",
+  "ingredients": [
+    {
+      "item": "minecraft:armadillo_scute"
+    }
+  ],
+  "results": [
+    {
+      "chance": 0.45,
+      "id": "minecraft:turtle_scute"
+    }
+  ]
+}

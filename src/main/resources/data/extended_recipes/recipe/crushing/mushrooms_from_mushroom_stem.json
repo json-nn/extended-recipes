@@ -1,0 +1,24 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "minecraft:mushroom_stem"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:brown_mushroom"
+    },
+    {
+      "chance": 0.25,
+      "id": "minecraft:brown_mushroom"
+    },
+    {
+      "id": "minecraft:red_mushroom"
+    },
+    {
+      "chance": 0.25,
+      "id": "minecraft:red_mushroom"
+    }
+  ]
+}

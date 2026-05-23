@@ -1,0 +1,16 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    {
+      "item": "minecraft:turtle_egg"
+    },
+    {
+      "item": "minecraft:moss_block"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:sniffer_egg"
+    }
+  ]
+}

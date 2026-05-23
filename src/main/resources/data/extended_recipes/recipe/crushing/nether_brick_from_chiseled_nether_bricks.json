@@ -1,0 +1,18 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "minecraft:chiseled_nether_bricks"
+    }
+  ],
+  "results": [
+    {
+      "chance": 0.9,
+      "id": "minecraft:nether_brick"
+    },
+    {
+      "chance": 0.1,
+      "id": "minecraft:wither_skeleton_skull"
+    }
+  ]
+}

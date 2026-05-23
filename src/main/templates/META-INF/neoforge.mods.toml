@@ -23,9 +23,10 @@ version="${mod_version}" #mandatory
 # A display name for the mod
 displayName="${mod_name}" #mandatory
 
+authors="Minechestplate team"
 # The description text for the mod (multi line!) (#mandatory)
 description='''
-Example mod description.
+Adds new QoL and other recipes.
 '''
 
 # A dependency - use the . to indicate dependency for a specific modid. Dependencies are optional.
@@ -46,7 +47,7 @@ Example mod description.
 [[dependencies.${mod_id}]]
 modId = "create"
 type = "required"
-versionRange = "[6.0.0,)"
+versionRange = "[0.5.1,)"
 ordering = "AFTER"
 side = "BOTH"
 

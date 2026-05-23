@@ -1,0 +1,14 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "create:scoria"
+    }
+  ],
+  "results": [
+    {
+      "chance": 0.4,
+      "id": "minecraft:blaze_powder"
+    }
+  ]
+}

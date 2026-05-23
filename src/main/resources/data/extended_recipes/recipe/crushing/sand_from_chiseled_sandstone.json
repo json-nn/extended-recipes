@@ -1,0 +1,21 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "minecraft:chiseled_sandstone"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:sand"
+    },
+    {
+      "chance": 0.7,
+      "id": "minecraft:sand"
+    },
+    {
+      "chance": 0.1,
+      "id": "minecraft:creeper_head"
+    }
+  ]
+}
